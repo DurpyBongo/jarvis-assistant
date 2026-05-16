@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.jpg
+*.jpeg
+*.png
+snapshot.jpg
+.DS_Store
+Thumbs.db
+.vscode/
